@@ -2,10 +2,12 @@
 
 I build desktop apps and small tools for things I use every day, from revision to train departures.
 
-## Projects
+## Projects at Tandemry
 
-- [Blurt](https://github.com/OI1ver/blurt) — a desktop revision app for the blurting method, with a timer and a board for getting ideas down quickly. [Download for macOS or Windows](https://github.com/OI1ver/blurt/releases).
-- [TransportPal](https://github.com/OI1ver/MagicMirror2-TransportPal) — a MagicMirror² module for live UK train departures, designed for a spare phone as a desk display.
+My maintained apps live under [Tandemry](https://github.com/Tandemry).
+
+- [Sprig](https://github.com/Tandemry/sprig): sticky-note study boards for macOS, with Markdown editing and visual links between notes. [Download Sprig](https://github.com/Tandemry/sprig/releases/latest).
+- [Platform](https://github.com/Tandemry/Platform): live UK train departures, platforms and delays in the macOS menu bar. [Download Platform](https://github.com/Tandemry/Platform/releases/latest).
 
 ## Open-source contributions
 
