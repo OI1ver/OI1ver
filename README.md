@@ -1,8 +1,15 @@
 # Oliver
 
-Do I have any idea what I'm doing? 
+I build desktop apps and small tools for things I use every day, from revision to train departures.
 
-Well, it depends on who you ask, but I'd say so. Not that I'm particularly credible in that aspect.. 
+## Projects
+
+- [Blurt](https://github.com/OI1ver/blurt) — a desktop revision app for the blurting method, with a timer and a board for getting ideas down quickly. [Download for macOS or Windows](https://github.com/OI1ver/blurt/releases).
+- [TransportPal](https://github.com/OI1ver/MagicMirror2-TransportPal) — a MagicMirror² module for live UK train departures, designed for a spare phone as a desk display.
+
+## Open-source contributions
+
+- [PreMiD: SharePoint team-site support](https://github.com/PreMiD/Activities/pull/11581) — an open contribution to the Microsoft 365 activity that shows when you're browsing SharePoint or viewing a file without sharing document details.
 
 ## Toolkit
 
