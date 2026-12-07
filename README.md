@@ -1,17 +1,6 @@
 # Oliver
 
-I build desktop apps and small tools for things I use every day, from revision to train departures.
-
-## Projects at Tandemry
-
-My maintained apps live under [Tandemry](https://github.com/Tandemry).
-
-- [Sprig](https://github.com/Tandemry/sprig): sticky-note study boards for macOS, with Markdown editing and visual links between notes. [Download Sprig](https://github.com/Tandemry/sprig/releases/latest).
-- [Platform](https://github.com/Tandemry/Platform): live UK train departures, platforms and delays in the macOS menu bar. [Download Platform](https://github.com/Tandemry/Platform/releases/latest).
-
-## Open-source contributions
-
-- [PreMiD: SharePoint team-site support](https://github.com/PreMiD/Activities/pull/11581) — an open contribution to the Microsoft 365 activity that shows when you're browsing SharePoint or viewing a file without sharing document details.
+I build a bunch of random stuff.
 
 ## Toolkit
 
