@@ -1,4 +1,4 @@
-![Animated ASCII Parsnip trips over a cursor](./parsnip-ascii.gif)
+<img src="./parsnip-transparent.gif" alt="Animated ASCII Parsnip trips over a cursor" width="100%">
 
 # Oliver
 
