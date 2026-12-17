@@ -6,13 +6,32 @@ I build a bunch of random stuff.
 
 ## Toolkit
 
+`$ ls toolkit`
+
+<table>
+  <tr>
+    <td align="center"><img src="./assets/icons/typescript.svg" width="28" height="28" alt=""><br><strong>TypeScript</strong></td>
+    <td align="center"><img src="./assets/icons/python.svg" width="28" height="28" alt=""><br><strong>Python</strong></td>
+    <td align="center"><img src="./assets/icons/lua.svg" width="28" height="28" alt=""><br><strong>Lua</strong></td>
+    <td align="center"><img src="./assets/icons/react.svg" width="28" height="28" alt=""><br><strong>React</strong></td>
+    <td align="center"><img src="./assets/icons/git.svg" width="28" height="28" alt=""><br><strong>Git</strong></td>
+    <td align="center"><img src="./assets/icons/figma.svg" width="28" height="28" alt=""><br><strong>Figma</strong></td>
+  </tr>
+</table>
+
+**What I build with it**
+
+- **Parsnip**: A little desktop companion with a locally hosted model. [See the ASCII loop](./parsnip-transparent.gif).
+- **Tandemry · Sprig**: Sticky-note study boards for macOS, built with SwiftUI. [See the repo](https://github.com/Tandemry/sprig).
+- **PreMiD**: TypeScript activities for Discord Rich Presence, including an update for the redesigned Teams app. [See the PR](https://github.com/PreMiD/Activities/pull/11602).
+
+<details>
+<summary>More tools</summary>
+
 **Languages**
 
 <p>
-  <img src="assets/icons/typescript.svg" width="32" height="32" alt="TypeScript" title="TypeScript">
   <img src="assets/icons/javascript.svg" width="32" height="32" alt="JavaScript" title="JavaScript">
-  <img src="assets/icons/python.svg" width="32" height="32" alt="Python" title="Python">
-  <img src="assets/icons/lua.svg" width="32" height="32" alt="Lua" title="Lua">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/icons/gdscript-dark.svg">
     <img src="assets/icons/gdscript.svg" width="32" height="32" alt="GDScript" title="GDScript">
@@ -32,7 +51,6 @@ I build a bunch of random stuff.
 **Frameworks and platforms**
 
 <p>
-  <img src="assets/icons/react.svg" width="32" height="32" alt="React" title="React">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/icons/nextjs-dark.svg">
     <img src="assets/icons/nextjs.svg" width="32" height="32" alt="Next.js" title="Next.js">
@@ -55,9 +73,7 @@ I build a bunch of random stuff.
 **Tools**
 
 <p>
-  <img src="assets/icons/figma.svg" width="32" height="32" alt="Figma" title="Figma">
   <img src="assets/icons/vscode.svg" width="32" height="32" alt="Visual Studio Code" title="Visual Studio Code">
-  <img src="assets/icons/git.svg" width="32" height="32" alt="Git" title="Git">
   <img src="assets/icons/github-actions.svg" width="32" height="32" alt="GitHub Actions" title="GitHub Actions">
   <img src="assets/icons/power-apps.svg" width="32" height="32" alt="Power Apps" title="Power Apps">
   <img src="assets/icons/power-automate.svg" width="32" height="32" alt="Power Automate" title="Power Automate">
@@ -66,6 +82,8 @@ I build a bunch of random stuff.
   <img src="assets/icons/ifs-cloud.svg" width="32" height="32" alt="IFS Cloud" title="IFS Cloud">
   <img src="assets/icons/discord-developer.svg" width="32" height="32" alt="Discord Developer Platform" title="Discord Developer Platform">
 </p>
+
+</details>
 
 **External projects**
 
