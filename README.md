@@ -1,3 +1,5 @@
+![Animated ASCII Parsnip trips over a cursor](./parsnip-ascii.gif)
+
 # Oliver
 
 I build a bunch of random stuff.
